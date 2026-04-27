@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* chessground requires an explicit size on its container */
+.cg-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+/* Subtle chess board tile pattern used as page background overlay */
+.chess-bg {
+  background-image:
+    linear-gradient(45deg, rgba(34,197,94,0.06) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(34,197,94,0.06) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(34,197,94,0.06) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(34,197,94,0.06) 75%);
+  background-size: 64px 64px;
+  background-position: 0 0, 0 32px, 32px -32px, -32px 0px;
+}
+
+/* Green glow text effect */
+.text-glow {
+  text-shadow:
+    0 0 30px rgba(34, 197, 94, 0.7),
+    0 0 60px rgba(34, 197, 94, 0.35),
+    0 0 100px rgba(34, 197, 94, 0.15);
+}
+
+/* Staggered opacity-0 base for animated elements */
+.anim-init {
+  opacity: 0;
+}
+
+/* Green box glow for cards / buttons */
+.glow-border {
+  box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.4), 0 0 20px rgba(34, 197, 94, 0.1);
+}
+
+.glow-border:hover {
+  box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.7), 0 0 30px rgba(34, 197, 94, 0.2);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #061206; }
+::-webkit-scrollbar-thumb { background: #163016; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #22c55e; }
